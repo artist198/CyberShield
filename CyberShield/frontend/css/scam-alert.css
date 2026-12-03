@@ -1,0 +1,32 @@
+.card2 form label{
+    font-weight:600;
+    display:block;
+    margin-bottom:6px
+}
+.card2 input,.card2 textarea{
+    width:100%;
+    box-sizing:border-box;
+    padding:11px 12px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:8px;
+    background:rgba(0,0,0,.18);
+    color:inherit;
+    outline:none
+}
+.card2 textarea{
+    resize:vertical;
+    min-height:150px;
+    font-family:inherit
+}
+.card2 input:focus,.card2 textarea:focus{
+    border-color:rgba(80,180,255,.7)
+}
+.card2 .btn{
+    padding:10px 16px;
+    border:0;
+    border-radius:8px;
+    cursor:pointer;
+    background:#1f8fff;
+    color:white;
+    font-weight:600
+}

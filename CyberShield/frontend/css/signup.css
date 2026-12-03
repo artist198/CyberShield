@@ -1,0 +1,24 @@
+/* Signup-specific styles */
+.auth .card{
+    max-width:460px
+}
+.auth .card h1{
+    margin-bottom:5px
+}
+.auth label{
+    display:block;
+    color:#b9c9d5;
+    margin:12px 0
+}
+.auth .check{
+    display:flex;
+    align-items:center;
+    gap:8px
+}
+.auth .check input{
+    width:auto;
+    margin:0
+}
+.auth .link{
+    color:var(--cyan)
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta name="description" content="CyberShield security analysis workspace: login.">
+  <title>
+   Login | CyberShield
+  </title>
+  <link href="css/global.css" rel="stylesheet"/>
+  <link href="css/login.css" rel="stylesheet"/>
+   <meta name="theme-color" content="#080d14">
+ </head>
+ <body>
+  <main class="auth">
+   <section class="card">
+    <b class="logo">
+     ◈ CYBERSHIELD
+    </b>
+    <h1>
+     Security Console
+    </h1>
+    <form id="loginForm">
+     <label for="email">Email</label><input id="email" name="email" autocomplete="username" placeholder="exampleemail@gmail.com" required type="text" inputmode="email"/>
+     <label for="password">Password</label><div class="password-field"><input id="password" name="password" minlength="8" autocomplete="current-password" placeholder="Enter your password" required type="password"/><button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false">Show</button></div>
+     <small class="muted password-hint">New passwords must contain at least 8 characters, including uppercase, lowercase, a number, and a symbol.</small>
+     <button class="btn" type="submit">
+      Authenticate
+     </button>
+     <p id="message">
+     </p>
+    </form>
+    <p class="muted">
+     New analyst?
+     <a class="link" href="signup.html">
+      Create an account
+     </a>
+    </p>
+   </section>
+  </main>
+  <script src="js/api.js">
+  </script>
+  <script src="js/password-toggle.js"></script>
+  <script src="js/login.js">
+  </script>
+ 
+</body>
+</html>
